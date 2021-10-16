@@ -1,4 +1,8 @@
- - 모듈 설치
+|작성자|작성일시|
+|-|-|
+| earthkingman | 2021-10-16 | 
+---
+- 모듈 설치
 npm install class-validator --save
 
 - DTO 파일 생성
