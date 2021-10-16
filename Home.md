@@ -9,7 +9,8 @@ Welcome to the 42SOF wiki!
 # 단위 기능 목록
 |기능| 링크 |
 |---|:---:|
-
+| Error Class | [Error Class](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/Error-Class) |
+| Validation| [Validation](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/Validation) |
 
 # 시퀀스 다이어그램
 
