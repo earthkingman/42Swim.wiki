@@ -1,3 +1,7 @@
+|작성자|작성일시|
+|-|-|
+| earthkingman | 2021-10-16 |
+----
 #### EC2 접속
 ```
 chmod 400 42stackoverflow.pem
