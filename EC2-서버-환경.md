@@ -48,7 +48,10 @@ ssh -i 42stackoverflow.pem ec2-user@3.36.121.236
 밑의 내용 작성
 
 ```
-  [mariadb] name = MariaDB baseurl = http://yum.mariadb.org/10.4/centos7-amd64 gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB gpgcheck=1
+ name = MariaDB
+baseurl = http://yum.mariadb.org/10.6/centos7-amd64
+gpgkey=https://yum.mariadb.org/RPM-GPG-KEY-MariaDB
+gpgcheck=1
 ```
 ```
   sudo yum install MariaDB-server MariaDB-client
