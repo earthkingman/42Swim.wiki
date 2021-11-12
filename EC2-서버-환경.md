@@ -28,6 +28,7 @@ ssh -i 42stackoverflow.pem ec2-user@3.36.121.236
 - nodejs
 ```
   wget https://nodejs.org/dist/v14.17.0/node-v14.17.0-linux-x64.tar.xz tar xvf node-v14.17.0-linux-x64.tar.xz cd node-v14.17.0-linux-x64/
+  tar xvf node-v14.17.3-linux-x64.tar.xz
 ```
 
 - 한국 시간대로 변경
