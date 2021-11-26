@@ -88,15 +88,17 @@ http {
 ### cd conf.d && vim 42sof.conf
 
 ```
- server {
+   server {
         listen       80 default_server;
         listen       [::]:80 default_server;
-        server_name  42sof.net _;
+        server_name  42sof _;
         root         /usr/share/nginx/html;
 
         # Load configuration files for the default server block.
         include /etc/nginx/default.d/*.conf;
-
+	location /api {
+	    proxy_pass http://127.0.0.1:5000;
+	}
         location / {
         sendfile off;
         proxy_pass         http://127.0.0.1:3000;
@@ -119,4 +121,35 @@ http {
             location = /50x.html {
         }
     }
+  server {
+    server_name 42sof.justdev.net; # managed by Certbot
+        root         /usr/share/nginx/html;
+
+        # Load configuration files for the default server block.
+        include /etc/nginx/default.d/*.conf;
+	location /api {
+	    proxy_pass http://127.0.0.1:5000;
+	}
+        location / {
+        sendfile off;
+        proxy_pass         http://127.0.0.1:3000;
+        proxy_redirect     default;
+        proxy_http_version 1.1;
+        proxy_set_header   Host              $host;
+        proxy_set_header   X-Real-IP         $remote_addr;
+        proxy_set_header   X-Forwarded-For   $proxy_add_x_forwarded_for;
+        proxy_set_header   X-Forwarded-Proto $scheme;
+        proxy_cache_bypass $http_upgrade;
+        proxy_max_temp_file_size 0;
+    }
+
+
+        error_page 404 /404.html;
+            location = /40x.html {
+        }
+
+        error_page 500 502 503 504 /50x.html;
+            location = /50x.html {
+        }
+}
 ```
