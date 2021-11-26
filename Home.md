@@ -7,6 +7,8 @@ Welcome to the 42SOF wiki!
 | Nginx Reverse Proxy 설정 | [Nginx Reverse Proxy 설정](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/Nginx-(Reverse-Proxy)) |
 | Nginx SSL 설정 | [Nginx SSL 설정](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/Nginx-SSL-%EC%84%A4%EC%A0%95) |
 | Sentry 설정 (로깅)| [Sentry 설정](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/sentry-%EC%A0%81%EC%9A%A9) |
+| 데이터베이스 자동화 백업| [백업 방법](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%9E%90%EB%8F%99%ED%99%94-%EB%B0%B1%EC%97%85) |
+
 ## 단위 기능 목록
 |기능| 링크 |
 |---|:---:|
