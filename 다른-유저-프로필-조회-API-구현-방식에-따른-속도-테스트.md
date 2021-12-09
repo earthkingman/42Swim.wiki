@@ -2,11 +2,15 @@
 다른 유저 프로필 조회 API 구현 방식에 따른 속도 테스트
 ### 이슈에 대한 설명
 다른 유저 프로필 조회 API 를 2가지 방식으로 구현했습니다.
+
 https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/%EB%8B%A4%EB%A5%B8-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C
+
 두 방식의 차이는 ji-park님이 위 링크에 자세히 정리해주셨습니다
 
 두 방식의 속도 차이를 측정하기 위해 2가지 데이터를 준비했습니다
+
 <img width="263" alt="스크린샷 2021-12-09 오후 9 05 20" src="https://user-images.githubusercontent.com/67993856/145396643-a380c02e-a8f4-4294-8c23-9ca7ca07ba25.png">
+
 <img width="172" alt="스크린샷 2021-12-09 오후 9 07 27" src="https://user-images.githubusercontent.com/67993856/145396669-0740ed4f-7965-4a16-807a-239d8aae4b53.png">
 
 user 1 은 질문 4000개 답변 2000개 댓글 1만개 고인물입니다.
