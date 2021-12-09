@@ -12,10 +12,14 @@ Welcome to the 42SOF wiki!
 ## 단위 기능 목록
 |기능| 링크 |
 |---|:---:|
-| Error Class | [Error Class](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/Error-Class) |
-| Validation| [Validation](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/Validation) |
+| Error Class | [상세 보기](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/Error-Class) |
+| Validation| [상세 보기](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/Validation) |
 
 
+## 성능 이슈
+|기능| 링크 |
+|---|:---:|
+| 다른 사용자 조회 | [상세 보기](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/Error-Class) |
 
 ## 에러 기록
 |기능| 링크 |
