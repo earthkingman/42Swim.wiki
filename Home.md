@@ -19,7 +19,7 @@ Welcome to the 42SOF wiki!
 ## 성능 이슈
 |기능| 링크 |
 |---|:---:|
-| 질문 상세 페이지  | [상세 보기](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/%EB%8B%A4%EB%A5%B8-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C) |
+| 질문 상세 페이지  | [상세 보기](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/%EC%A7%88%EB%AC%B8-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%83%81%EC%84%B8%EB%B3%B4%EA%B8%B0) |
 | 다른 사용자 조회 | [상세 보기](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/%EB%8B%A4%EB%A5%B8-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C) |
 
 ## 에러 기록
