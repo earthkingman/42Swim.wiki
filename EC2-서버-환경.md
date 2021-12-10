@@ -71,4 +71,5 @@ gpgcheck=1
 - redis 설치
 ```
 sudo amazon-linux-extras install redis6
+
 sudo systemctl start redis
