@@ -26,6 +26,5 @@ Welcome to the 42SOF wiki!
 |기능| 링크 |
 |---|:---:|
 | EC2  address already in use :::5000 | [ EC2  address already in use :::5000](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/%EC%9D%B4%EB%AF%B8-%EC%82%AC%EC%9A%A9%EC%A4%91%EC%9D%B8-%ED%8F%AC%ED%8A%B8%EB%B2%88%ED%98%B8) |
-
 | Mysql 연결 에러| [ Mysql 연결 에러](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/%5Bmysql%5D-Access-denied-for-user-'root'@'ip'-(using-password:-YES)) |
 
