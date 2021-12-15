@@ -14,7 +14,7 @@ Welcome to the 42SOF wiki!
 |---|:---:|
 | Error Class | [상세 보기](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/Error-Class) |
 | Validation| [상세 보기](https://github.com/earthkingman/NodeJS-React-42StackOverFlow/wiki/Validation) |
-
+| API 보안 | [상세 보기]()
 
 ## 성능 이슈
 |기능| 링크 |
